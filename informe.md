@@ -1,5 +1,3 @@
-<img width="1200" height="520" alt="figura-1-arquitectura" src="https://github.com/user-attachments/assets/7df60f5a-f757-4396-9196-be612fcab994" /># Informe de práctica: Desarrollo y despliegue de una Pokédex con React, PokeAPI y Docker Compose
-
 ## 1. Título
 
 **Desarrollo y despliegue local de una aplicación web Pokédex mediante React, consumo de PokeAPI y contenedores Docker Compose.**
@@ -22,39 +20,8 @@ Docker Compose facilita la configuración y ejecución del servicio mediante el 
 
 **Figura 1.** Arquitectura general de la aplicación y comunicación con PokeAPI.
 
-![Uploading figura-1-arquitect<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
-  <defs>
-    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#355c7d"/></marker>
-    <style>
-      .box{fill:#f3f7fb;stroke:#355c7d;stroke-width:3;rx:18;}
-      .title{font: bold 27px Arial,sans-serif; fill:#17324d}
-      .body{font: 21px Arial,sans-serif; fill:#243746}
-      .small{font: 18px Arial,sans-serif; fill:#465b6b}
-      .arrow{stroke:#355c7d;stroke-width:4;fill:none;marker-end:url(#arrow)}
-    </style>
-  </defs>
-  <rect width="1200" height="520" fill="#ffffff"/>
-  <text x="600" y="48" text-anchor="middle" class="title">Arquitectura de la aplicación Pokédex</text>
-  <rect class="box" x="55" y="145" width="315" height="220"/>
-  <text class="title" x="212" y="190" text-anchor="middle">Navegador</text>
-  <text class="body" x="212" y="235" text-anchor="middle">Interfaz React</text>
-  <text class="body" x="212" y="270" text-anchor="middle">10 tarjetas Pokémon</text>
-  <text class="small" x="212" y="315" text-anchor="middle">Nombre · imagen · descripción</text>
-  <rect class="box" x="445" y="145" width="310" height="220"/>
-  <text class="title" x="600" y="190" text-anchor="middle">Lógica de consulta</text>
-  <text class="body" x="600" y="235" text-anchor="middle">src/api.js</text>
-  <text class="body" x="600" y="270" text-anchor="middle">Solicita lista y detalles</text>
-  <text class="small" x="600" y="315" text-anchor="middle">URL base desde variable VITE_</text>
-  <rect class="box" x="830" y="145" width="315" height="220"/>
-  <text class="title" x="987" y="190" text-anchor="middle">PokeAPI</text>
-  <text class="body" x="987" y="235" text-anchor="middle">API externa</text>
-  <text class="body" x="987" y="270" text-anchor="middle">Datos de Pokémon</text>
-  <text class="small" x="987" y="315" text-anchor="middle">Detalles y especie</text>
-  <path class="arrow" d="M370 255 H435"/>
-  <path class="arrow" d="M755 255 H820"/>
-  <text class="small" x="600" y="420" text-anchor="middle">Las peticiones se realizan desde el navegador y la interfaz presenta los datos recibidos.</text>
-</svg>
-ura.svg…]()
+<img width="1200" height="520" alt="figura-1-arquitectura" src="https://github.com/user-attachments/assets/7df60f5a-f757-4396-9196-be612fcab994" /># Informe de práctica: Desarrollo y despliegue de una Pokédex con React, PokeAPI y Docker Compose
+
 
 
 **Figura 2.** Flujo de construcción por etapas y ejecución de la aplicación con Docker.
