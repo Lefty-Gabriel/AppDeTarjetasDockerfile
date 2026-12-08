@@ -1,0 +1,8 @@
+services:
+  pokedex:
+    build:
+      context: .
+      args:
+        VITE_POKEAPI_BASE_URL: ${VITE_POKEAPI_BASE_URL:?Crea el archivo .env a partir de .env.example}
+    ports:
+      - "127.0.0.1:8080:80"
